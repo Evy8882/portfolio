@@ -8,17 +8,11 @@ function About() {
       <div className="content">
       <h1 className="appear">Sobre Mim</h1>
         <div className="appear">
-          Sou um jovem de 17 anos e desenvolvedor em formação, apaixonado por programação
-          desde muito cedo. Gosto de entender <b>como as coisas funcionam por trás do código</b>, aplicando esse
-          conhecimento em aplicações web, desktop e jogos.
-          <br />
-        <br />
-          Estou indo para o último ano do meu curso técnico em <b>Desenvolvimento de Sistemas</b> e já desenvolvi diversos projetos que me ajudaram a aprimorar minhas habilidades.
-          <br />
-          <br />
-          Valorizo aprendizado constante e projetos que
-          desafiem minha lógica e criatividade. Meu objetivo é evoluir como
-          desenvolvedor e criar soluções <b>úteis, bem estruturadas e interessantes</b>.
+          Sou um jovem programador de 18 anos com formação técnica em <b>Desenvolvimento de Sistemas</b>
+          <br /> <br />
+          Tenho experiência em desenvolvimento web, mobile e desktop, com foco em <b>Front-end</b> e <b>Back-end</b>.
+          <br /> <br />
+          Estou sempre em busca de novos desafios e oportunidades para aprimorar minhas habilidades e contribuir para projetos inovadores.
         </div>
         <br />
     

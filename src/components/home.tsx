@@ -68,7 +68,7 @@ function Home() {
       <h1 style={{display: "none"}}>Everton Mancio</h1> {/* para SEO */}
       <h2>Desenvolvedor em Formação | Sites, jogos e aplicações interativas</h2>
       <p className="short-description">
-        Estudante de Desenvolvimento de Sistemas focado em <b>JavaScript</b>,{" "}
+        Desenvolvimento de Sistemas, focado em <b>JavaScript</b>,{" "}
         <b>TypeScript</b>, <b>React</b>, <b>PHP</b> e <b>python</b>, com
         interesse em <b>aplicações web</b>, <b>jogos</b> e{" "}
         <b>projetos interativos</b>. Busco unir lógica, criatividade e
